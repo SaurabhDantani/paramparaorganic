@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-opensans), sans-serif;
+  --font-display: var(--font-lexend), sans-serif;
+  --color-po-green: #428d3d;
+  --color-po-hover: #ffd7c4;
+  --color-po-brown: #773414;
+}
+
+:root {
+  --background: #1a0f0a;
+  --foreground: #ffffff;
+}
+
+body {
+  background-image: url('/images/only-wall.jpg');
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: var(--foreground);
+  font-family: var(--font-opensans), sans-serif;
+  min-height: 100vh;
+}
+
+/* Custom Design Styles */
+
+.header-pattern {
+  background-image: url('/images/border3.jpg');
+  background-repeat: repeat-x;
+  background-size: auto 65px;
+  height: 65px;
+  width: 100%;
+}
+
+/* Custom Translucent Overlays */
+.bg-translucent-dark {
+  background-color: rgba(0, 0, 0, 0.46);
+  backdrop-filter: blur(4px);
+}
+
+.bg-translucent-darker {
+  background-color: rgba(0, 0, 0, 0.72);
+  backdrop-filter: blur(6px);
+}
+
+.bg-translucent-light {
+  background-color: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.bg-translucent-light-hover:hover {
+  background-color: rgba(255, 255, 255, 0.18);
+  border-color: rgba(255, 255, 255, 0.3);
+  transition: all 0.3s ease;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+}
+::-webkit-scrollbar-thumb {
+  background: #428d3d;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #357031;
+}
+
+/* Animations */
+@keyframes slideLeft {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
